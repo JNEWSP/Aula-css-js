@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação Numérica</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Validação Numérica</h1>
+        
+        <form id="numberForm">
+            <div class="form-group">
+                <label for="numberA">Campo A:</label>
+                <input type="number" id="numberA" placeholder="Digite o número A" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="numberB">Campo B:</label>
+                <input type="number" id="numberB" placeholder="Digite o número B" required>
+            </div>
+            
+            <button type="submit">Validar</button>
+        </form>
+        
+        <div id="message" class="message"></div>
+        
+        <div class="instructions">
+            <h3>Instruções:</h3>
+            <ul>
+                <li>Digite um número no Campo A</li>
+                <li>Digite um número no Campo B</li>
+                <li>Clique no botão "Validar"</li>
+                <li>O formulário será válido se o número B for maior que o número A</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
